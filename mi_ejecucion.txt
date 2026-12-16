@@ -1,0 +1,43 @@
+TAREA 3LNX.3.1 - Parte 4
+Vanessa Rodriguez Paredes
+1. Script ejecutado: 01-cola.sbatch
+2. Comando utilizado: sbatch 01-cola.sbatch
+3. Identificador del trabajo (JobID): 1
+4. Estado del trabajo:
+    hpc@codespaces-d63ea6:~/practica$ squeue --me
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+                 1  docencia     cola      hpc  R       0:11      1 aula01
+    hpc@codespaces-d63ea6:~/practica$ scontrol show job 1
+        JobId=1 JobName=cola
+        UserId=hpc(1002) GroupId=hpc(1002) MCS_label=N/A
+        Priority=1 Nice=0 Account=(null) QOS=(null)
+        JobState=RUNNING Reason=None Dependency=(null)
+        Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+        RunTime=00:00:28 TimeLimit=00:03:00 TimeMin=N/A
+        SubmitTime=2026-12-16T17:46:02 EligibleTime=2026-12-16T17:46:02
+        AccrueTime=2026-12-16T17:46:02
+        StartTime=2026-12-16T17:46:02 EndTime=2026-12-16T17:49:02 Deadline=N/A
+        SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-16T17:46:02 Scheduler=Main
+        Partition=docencia AllocNode:Sid=localhost:1900
+        ReqNodeList=(null) ExcNodeList=(null)
+        NodeList=aula01
+        BatchHost=aula01
+        NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+        ReqTRES=cpu=1,mem=1M,node=1,billing=1
+        AllocTRES=cpu=2,node=1,billing=2
+        Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+        MinCPUsNode=1 MinMemoryNode=0 MinTmpDiskNode=0
+        Features=(null) DelayBoot=00:00:00
+        OverSubscribe=NO Exclusive=NODE Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+        Command=/home/hpc/practica/01-cola.sbatch
+        SubmitLine=sbatch 01-cola.sbatch
+        WorkDir=/home/hpc/practica
+        StdErr=
+        StdIn=/dev/null
+        StdOut=/home/hpc/practica/cola-1.out
+        TresPerTask=cpu=1
+5. Salida generada por el trabajo (cola-1.out)
+    hpc@codespaces-d63ea6:~/practica$ cat cola-1.out 
+        Trabajo 1 en codespaces-d63ea6
+        2026-12-16T17:46:03+00:00
+        2026-12-16T17:48:03+00:00
